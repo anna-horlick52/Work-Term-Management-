@@ -23,13 +23,13 @@ This project has been created to develop a functional Work Term Management Syste
    
     a.	Navigate to the folder location and open index.html and api.php
   	
-       i.	Submitted in coop zip folder
+         i.	Submitted in coop zip folder
   	 
     b.	Default credentials used:
   	 
-       i.	Username: root
+         i.	Username: root
   	
-       ii.	Password: null, field empty
+         ii.	Password: null, field empty
   	
 4.	In the XAMPP Control Panel and select Admin on the Apache row
    
