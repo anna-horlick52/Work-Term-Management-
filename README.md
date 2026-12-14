@@ -35,13 +35,13 @@ This project has been created to develop a functional Work Term Management Syste
    
     a.	Add api.php?action=positions to the end of the address in the browser.
   	
-       i.	This will show all available positions in a JSON format, testing that the api is functional
+         i.	This will show all available positions in a JSON format, testing that the api is functional
 
-      ii.	Positions can be substituted with any other table
+        ii.	Positions can be substituted with any other table
   	
 5.	When Admin is selected, it opens the XAMPP start page. In the address bar of the browser, delete everything after localhost/
    
     a.	Enter coop/index.html
 
-      i.	localhost/coop/index.html is the final browser address. This should open the Coop Management Application, where data from the tables created will be   available for use. 
+        i.	localhost/coop/index.html is the final browser address. This should open the Coop Management Application, where data from the tables created will be   available for use. 
 
